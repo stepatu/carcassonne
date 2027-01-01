@@ -1,8 +1,9 @@
 /* Počítadlo běží i bez sítě. Stránka se bere ze sítě, když odpoví do 3 s, jinak uložená; zbytek z paměti.
    Při změně ikon nebo písem zvyš číslo v CACHE. */
-const CACHE = 'carcassonne-1';
+const CACHE = 'carcassonne-2';
 const FILES = ['./', 'manifest.webmanifest', 'ikona.svg', 'ikona-180.png', 'ikona-192.png',
-  'pisma/archivo-latin.woff2', 'pisma/archivo-latin-ext.woff2'];
+  'pisma/grenze-latin-600.woff2', 'pisma/grenze-latin-800.woff2',
+  'pisma/grenze-latin-ext-600.woff2', 'pisma/grenze-latin-ext-800.woff2'];
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
